@@ -1,4 +1,4 @@
-.PHONY: help $(MAKECMDGOALS) # make everything run
+.PHONY: $(MAKECMDGOALS) # make everything run
 .ONESHELL:
 
 help: ## Display this help screen
